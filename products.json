@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -75,7 +75,7 @@
      "name": "Marchew luz (600g-900g)",
      "size": 750,
      "unit": "g",
-     "price": 2.49,
+     "price": 1.79,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4030/stn,product"
     },
@@ -249,13 +249,13 @@
      "url": "https://www.frisco.pl/pid,149254/stn,product"
     },
     "twarog": {
-     "brand": "Kanka",
+     "brand": "Bieluch",
      "name": "Twaróg półtłusty",
      "size": 250,
      "unit": "g",
-     "price": 4.49,
+     "price": 4.26,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,142601/stn,product"
+     "url": "https://www.frisco.pl/pid,1014186/stn,product"
     },
     "jogurt": {
      "brand": "Kanka",
@@ -343,7 +343,7 @@
      "name": "Ryż biały",
      "size": 1000,
      "unit": "g",
-     "price": 6.29,
+     "price": 5.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,145050/stn,product"
     },
@@ -388,7 +388,7 @@
      "name": "Mąka pszenna razowa (typ 2000) BIO",
      "size": 1000,
      "unit": "g",
-     "price": 11.59,
+     "price": 9.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,7474/stn,product"
     },
@@ -478,7 +478,7 @@
      "name": "Warzywa na patelnię mrożone",
      "size": 450,
      "unit": "g",
-     "price": 8.99,
+     "price": 7.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,599/stn,product"
     },
@@ -559,7 +559,7 @@
      "name": "Mango mrożone BIO",
      "size": 300,
      "unit": "g",
-     "price": 16.99,
+     "price": 14.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,111311/stn,product"
     },
@@ -694,7 +694,7 @@
      "name": "EXCELLENCE Czekolada gorzka z 70% zawartością kakao",
      "size": 100,
      "unit": "g",
-     "price": 18.99,
+     "price": 12.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,11789/stn,product"
     },
@@ -739,7 +739,7 @@
      "name": "Słonecznik łuskany",
      "size": 100,
      "unit": "g",
-     "price": 2.99,
+     "price": 4.29,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4839/stn,product"
     },
@@ -757,7 +757,7 @@
      "name": "Orzeszki ziemne solone",
      "size": 140,
      "unit": "g",
-     "price": 8.19,
+     "price": 6.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,170/stn,product"
     },
@@ -856,7 +856,7 @@
      "name": "Pomarańcze deserowe 3-4 szt. (960g-1440g)",
      "size": 1200,
      "unit": "g",
-     "price": 6.99,
+     "price": 9.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,12075/stn,product"
     },
@@ -865,7 +865,7 @@
      "name": "Kiwi sztuka",
      "size": 80,
      "unit": "g",
-     "price": 1.49,
+     "price": 1.69,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,147225/stn,product"
     },
@@ -874,7 +874,7 @@
      "name": "Buraki gotowane BIO",
      "size": 500,
      "unit": "g",
-     "price": 4.79,
+     "price": 5.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,144354/stn,product"
     },
@@ -892,7 +892,7 @@
      "name": "Por",
      "size": 250,
      "unit": "g",
-     "price": 4.99,
+     "price": 3.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,10989/stn,product"
     },
@@ -991,9 +991,9 @@
      "name": "Polędwiczka wieprzowa (400g-600g)",
      "size": 500,
      "unit": "g",
-     "price": 15.74,
+     "price": 22.49,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1141014/stn,product"
+     "url": "https://www.frisco.pl/pid,141014/stn,product"
     },
     "kielbasa": {
      "brand": "Jbb Bałdyga",
@@ -1018,7 +1018,7 @@
      "name": "Filety śledziowe w sosie koperkowym",
      "size": 280,
      "unit": "g",
-     "price": 10.79,
+     "price": 8.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,1816/stn,product"
     },
@@ -1153,7 +1153,7 @@
      "name": "Makaron fale (tagliatelle mosse)",
      "size": 400,
      "unit": "g",
-     "price": 6.09,
+     "price": 5.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4288/stn,product"
     },
@@ -1241,7 +1241,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1264,10 +1264,10 @@
     },
     "papryka": {
      "brand": "",
-     "name": "Papryka czerwona 300g",
-     "size": 300,
+     "name": "Papryka czerwona nadziewana serem, 150 g",
+     "size": 150,
      "unit": "g",
-     "price": 12.99,
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1307,10 +1307,10 @@
     },
     "marchew": {
      "brand": "",
-     "name": "Marchew 0,5 kg",
-     "size": 500,
+     "name": "Provitus Marchewka zasmażana, 480 g",
+     "size": 480,
      "unit": "g",
-     "price": 2.99,
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1332,19 +1332,12 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "rzodkiewki": {
-     "brand": "",
-     "name": "Rzodkiewka pęczek sztuka",
-     "price": 4.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "salata": {
      "brand": "",
-     "name": "Mix sałat, 150 g",
-     "size": 150,
+     "name": "GRAAL Salatino Tuńczyk z kuskusem perłowym i suszonymi pomidorami, 160 g",
+     "size": 160,
      "unit": "g",
-     "price": 7.99,
+     "price": 14.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1814,17 +1807,19 @@
     },
     "awokado": {
      "brand": "",
-     "name": "Awokado sztuka",
-     "price": 8.99,
+     "name": "Maska do włosów odżywcza awokado i masło shea 300ml",
+     "size": 300,
+     "unit": "ml",
+     "price": 14.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "borowki": {
      "brand": "",
-     "name": "Borówka 125 g",
-     "size": 125,
+     "name": "Łowicz borówka, 230 g",
+     "size": 230,
      "unit": "g",
-     "price": 16.99,
+     "price": 11.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1882,15 +1877,6 @@
      "brand": "",
      "name": "Kalafior sztuka",
      "price": 13.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "pomidorki": {
-     "brand": "",
-     "name": "Pomidor daktylowy /cherry 250 g",
-     "size": 250,
-     "unit": "g",
-     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2118,7 +2104,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-11-29",
+   "checked": "2026-11-30",
    "source": "kronan.is",
    "items": {
     "pomidor": {
