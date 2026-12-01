@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -303,13 +303,13 @@
      "url": "https://www.frisco.pl/pid,129541/stn,product"
     },
     "maslo": {
-     "brand": "Polmlek",
+     "brand": "Osm Łowicz",
      "name": "Masło extra",
      "size": 200,
      "unit": "g",
      "price": 5.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,11515/stn,product"
+     "url": "https://www.frisco.pl/pid,125853/stn,product"
     },
     "chleb": {
      "brand": "Biopiekarnia",
@@ -793,9 +793,9 @@
      "name": "Chleb tostowy pełnoziarnisty",
      "size": 500,
      "unit": "g",
-     "price": 6.99,
+     "price": 4.89,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,104065/stn,product"
+     "url": "https://www.frisco.pl/pid,1104065/stn,product"
     },
     "batat": {
      "brand": "Frisco Fresh",
@@ -1241,7 +1241,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1343,10 +1343,10 @@
     },
     "banan": {
      "brand": "",
-     "name": "Banan 0.5kg",
-     "size": 500,
+     "name": "Mus banan-jabłko bez cukru Sante, 200 g",
+     "size": 200,
      "unit": "g",
-     "price": 5.99,
+     "price": 5.39,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1796,15 +1796,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "batat": {
-     "brand": "",
-     "name": "Ziemniaki słodkie bataty 400g",
-     "size": 400,
-     "unit": "g",
-     "price": 10.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "awokado": {
      "brand": "",
      "name": "Maska do włosów odżywcza awokado i masło shea 300ml",
@@ -1907,8 +1898,10 @@
     },
     "pietruszka": {
      "brand": "",
-     "name": "Natka pietruszki pęczek",
-     "price": 4.59,
+     "name": "Kamis natka pietruszki, 8 g",
+     "size": 8,
+     "unit": "g",
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2104,7 +2097,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-11-30",
+   "checked": "2026-12-01",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2266,9 +2259,9 @@
     "piers": {
      "brand": "",
      "name": "Ódýrt kjúklingabringur",
-     "size": 800,
+     "size": 700,
      "unit": "g",
-     "price": 2215,
+     "price": 1938,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100244878"
     },
@@ -2589,12 +2582,12 @@
     },
     "oliwa": {
      "brand": "",
-     "name": "Monini ólífuolía extra virgin 500ml",
-     "size": 500,
+     "name": "Monini ólífuolía extra virgin 250ml",
+     "size": 250,
      "unit": "ml",
-     "price": 999,
+     "price": 569,
      "currency": "ISK",
-     "url": "https://kronan.is/vara/100267326"
+     "url": "https://kronan.is/vara/100267324"
     },
     "ciecierzyca": {
      "brand": "",
