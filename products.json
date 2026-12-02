@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-02",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -249,13 +249,13 @@
      "url": "https://www.frisco.pl/pid,149254/stn,product"
     },
     "twarog": {
-     "brand": "Bieluch",
+     "brand": "Kanka",
      "name": "Twaróg półtłusty",
      "size": 250,
      "unit": "g",
-     "price": 4.26,
+     "price": 4.49,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1014186/stn,product"
+     "url": "https://www.frisco.pl/pid,142601/stn,product"
     },
     "jogurt": {
      "brand": "Kanka",
@@ -853,12 +853,12 @@
     },
     "pomarancza": {
      "brand": "Frisco Fresh",
-     "name": "Pomarańcze deserowe 3-4 szt. (960g-1440g)",
-     "size": 1200,
+     "name": "Pomarańcze siatka",
+     "size": 1000,
      "unit": "g",
-     "price": 9.59,
+     "price": 6.29,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,12075/stn,product"
+     "url": "https://www.frisco.pl/pid,141215/stn,product"
     },
     "kiwi": {
      "brand": "Frisco Fresh",
@@ -2097,7 +2097,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-01",
+   "checked": "2026-12-02",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2243,7 +2243,7 @@
      "name": "sítrónur",
      "size": 165,
      "unit": "g",
-     "price": 88,
+     "price": 84,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100253498"
     },
@@ -2258,12 +2258,12 @@
     },
     "piers": {
      "brand": "",
-     "name": "Ódýrt kjúklingabringur",
-     "size": 700,
+     "name": "Holta kjúklingabringur 100%",
+     "size": 640,
      "unit": "g",
-     "price": 1938,
+     "price": 2207,
      "currency": "ISK",
-     "url": "https://kronan.is/vara/100244878"
+     "url": "https://kronan.is/vara/100201209"
     },
     "indyk_mielone": {
      "brand": "",
