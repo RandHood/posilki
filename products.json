@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -671,6 +671,15 @@
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
     },
+    "maslo_orzechowe": {
+     "brand": "Deseo",
+     "name": "Masło z orzechów arachidowych (100% orzechów arachidowych)",
+     "size": 200,
+     "unit": "g",
+     "price": 23.99,
+     "currency": "PLN",
+     "url": "https://www.frisco.pl/pid,152309/stn,product"
+    },
     "miod": {
      "brand": "Pszczelarz Kozacki",
      "name": "Miód lipowy",
@@ -793,9 +802,9 @@
      "name": "Chleb tostowy pełnoziarnisty",
      "size": 500,
      "unit": "g",
-     "price": 4.89,
+     "price": 6.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1104065/stn,product"
+     "url": "https://www.frisco.pl/pid,104065/stn,product"
     },
     "batat": {
      "brand": "Frisco Fresh",
@@ -1241,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1289,19 +1298,10 @@
     },
     "brokul": {
      "brand": "",
-     "name": "Hortex Brokuły różyczki, 450 g",
-     "size": 450,
+     "name": "FRoSTA Burgery z kalafiora i brokuła 200 g, (2 sztuki)",
+     "size": 200,
      "unit": "g",
-     "price": 12.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "szpinak": {
-     "brand": "",
-     "name": "Hortex Szpinak liście, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 11.99,
+     "price": 10.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1368,10 +1368,10 @@
     },
     "cytryna": {
      "brand": "",
-     "name": "Żubr cytrynowy 20% 0,2 l",
-     "size": 200,
+     "name": "Herbapol Cytryna, 420 ml",
+     "size": 420,
      "unit": "ml",
-     "price": 18.99,
+     "price": 11.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1472,10 +1472,10 @@
     },
     "platki": {
      "brand": "",
-     "name": "Młyny Stoisław Płatki owsiane górskie ekstra, 500 g",
-     "size": 500,
+     "name": "Activlab Super protein płatki owsiane i ryżowe z bananami, 300 g",
+     "size": 300,
      "unit": "g",
-     "price": 5.49,
+     "price": 12.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1488,66 +1488,30 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "gryczana": {
-     "brand": "",
-     "name": "Sonko kasza gryczana prażona, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 10.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "jeczmienna": {
-     "brand": "",
-     "name": "Szczytno Premium Kasza jęczmienna perłowa średnia, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 5.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "makaron": {
-     "brand": "",
-     "name": "Carrefour Extra Makaron Spaghetti Pełnoziarnisty, 500 g",
-     "size": 500,
-     "unit": "g",
-     "price": 6.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "soczewica": {
-     "brand": "",
-     "name": "Cenos Soczewica czerwona, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 10.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "maka": {
      "brand": "",
-     "name": "Basia mąka tortowa, 1 kg",
-     "size": 1000,
+     "name": "Mąka ryżowa 500g Naura",
+     "size": 500,
      "unit": "g",
-     "price": 7.39,
+     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "wloskie": {
      "brand": "",
-     "name": "Simpl Orzech włoski, 100 g",
-     "size": 100,
-     "unit": "g",
-     "price": 7.99,
+     "name": "Olej z orzechów włoskich, 250 ml",
+     "size": 250,
+     "unit": "ml",
+     "price": 21.59,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "migdaly": {
      "brand": "",
-     "name": "Simpl Migdały łuskane, 100 g",
-     "size": 100,
+     "name": "Sante Go On Granola proteinowa orzech laskowy migdał czekolada 300 g",
+     "size": 300,
      "unit": "g",
-     "price": 7.99,
+     "price": 16.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1560,75 +1524,12 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "pomidory_puszka": {
-     "brand": "",
-     "name": "Mutti pomidory drobno krojone, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 9.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "hummus": {
-     "brand": "",
-     "name": "Sante Hummus z suszonymi pomidorami, 115 g",
-     "size": 115,
-     "unit": "g",
-     "price": 5.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "soja": {
-     "brand": "",
-     "name": "Tao Tao Sos sojowo-grzybowy, 150 ml",
-     "size": 150,
-     "unit": "ml",
-     "price": 11.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "warzywa_mr": {
-     "brand": "",
-     "name": "Hortex Warzywa na patelnię, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 12.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "olej": {
-     "brand": "",
-     "name": "Kujawski Olej rzepakowy z pierwszego tłoczenia, 500 ml",
-     "size": 500,
-     "unit": "ml",
-     "price": 9.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "ciecierzyca": {
-     "brand": "",
-     "name": "Ciecierzyca 500g",
-     "size": 500,
-     "unit": "g",
-     "price": 8.09,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "fasola_biala": {
-     "brand": "",
-     "name": "Fasola biała konserwowa, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 4.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "kukurydza": {
      "brand": "",
-     "name": "Mc Kukurydza konserwowa, 340 g",
-     "size": 340,
+     "name": "Kwidzyn kukurydza konserwowa, 400 g",
+     "size": 400,
      "unit": "g",
-     "price": 6.19,
+     "price": 5.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1641,42 +1542,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "krewetki": {
-     "brand": "",
-     "name": "Krewetki z masłem czosnkowym, 250 g",
-     "size": 250,
-     "unit": "g",
-     "price": 29.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "kuskus": {
-     "brand": "",
-     "name": "Mc kasza kuskus, 250 g",
-     "size": 250,
-     "unit": "g",
-     "price": 4.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "makaron_ryzowy": {
-     "brand": "",
-     "name": "Tao Tao Makaron ryżowy wstążki, 200 g",
-     "size": 200,
-     "unit": "g",
-     "price": 13.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "spaghetti": {
-     "brand": "",
-     "name": "Carrefour Extra Makaron Spaghetti Pełnoziarnisty, 500 g",
-     "size": 500,
-     "unit": "g",
-     "price": 6.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "bulka_tarta": {
      "brand": "",
      "name": "Mamut Bułka tarta wrocławska, 450 g",
@@ -1686,57 +1551,39 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "maslo_orzechowe": {
-     "brand": "",
-     "name": "Go On masło orzechowe, 500 g",
-     "size": 500,
-     "unit": "g",
-     "price": 17.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "miod": {
      "brand": "",
-     "name": "Miód lipowy, 470 g",
-     "size": 470,
+     "name": "Halls dropsy miód z cytryną, 33.5 g",
+     "size": 33.5,
      "unit": "g",
-     "price": 21.49,
+     "price": 4.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "kakao": {
      "brand": "",
-     "name": "Gellwe kakao, 80 g",
-     "size": 80,
+     "name": "Roshen Wafers Milk kakaowe, 72 g",
+     "size": 72,
      "unit": "g",
-     "price": 9.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "czekolada": {
-     "brand": "",
-     "name": "Merci czekolada gorzka, 100 g",
-     "size": 100,
-     "unit": "g",
-     "price": 12.99,
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "daktyle": {
      "brand": "",
-     "name": "Daktyle suszone Deglet Nour, 180 g",
-     "size": 180,
+     "name": "Pomidor daktylowy /cherry 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 7.99,
+     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "rodzynki": {
      "brand": "",
-     "name": "Simpl Rodzynki, 100 g",
-     "size": 100,
+     "name": "Sante Bakalie Rodzynki sułtańskie, 125 g",
+     "size": 125,
      "unit": "g",
-     "price": 2.49,
+     "price": 9.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1746,24 +1593,6 @@
      "size": 300,
      "unit": "g",
      "price": 12.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "slonecznik": {
-     "brand": "",
-     "name": "Mc Słonecznik łuskany 180 g",
-     "size": 180,
-     "unit": "g",
-     "price": 6.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "nerkowce": {
-     "brand": "",
-     "name": "Simpl Orzechy nerkowca, 100 g",
-     "size": 100,
-     "unit": "g",
-     "price": 7.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1830,10 +1659,10 @@
     },
     "truskawki": {
      "brand": "",
-     "name": "Hortex Truskawki, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 13.99,
+     "name": "Kubuś Waterrr woda smakowa truskawka, 500 ml",
+     "size": 500,
+     "unit": "ml",
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1903,15 +1732,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "imbir": {
-     "brand": "",
-     "name": "House of Asia imbir do sushi, 190 g",
-     "size": 190,
-     "unit": "g",
-     "price": 11.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "koperek": {
      "brand": "",
      "name": "Koperek pęczek",
@@ -1932,24 +1752,6 @@
      "size": 250,
      "unit": "g",
      "price": 10.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "losos_wedz": {
-     "brand": "",
-     "name": "Łosoś atlantycki wędzony na zimno plastrowany, 100 g",
-     "size": 100,
-     "unit": "g",
-     "price": 15.29,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "sledz": {
-     "brand": "",
-     "name": "Filety śledziowe od serca ze śliwką 300g",
-     "size": 300,
-     "unit": "g",
-     "price": 16.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2027,98 +1829,17 @@
     },
     "penne": {
      "brand": "",
-     "name": "Makaron ekologiczny penne rigate, 500 g",
-     "size": 500,
+     "name": "Makaron penne niski indeks glikemiczny Pol-Mak, 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 7.79,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "fusilli": {
-     "brand": "",
-     "name": "Lubella makaron świderki, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 7.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "farfalle": {
-     "brand": "",
-     "name": "Lubella makaron kokarda, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 7.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "tagliatelle": {
-     "brand": "",
-     "name": "Lubella Makaron wstążki, 400 g",
-     "size": 400,
-     "unit": "g",
-     "price": 7.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "napoj_sojowy": {
-     "brand": "",
-     "name": "Alpro Napój sojowy 1 l",
-     "size": 1000,
-     "unit": "ml",
-     "price": 15.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "passata": {
-     "brand": "",
-     "name": "Pudliszki Passata przecier pomidorowy, 500 g",
-     "size": 500,
-     "unit": "g",
-     "price": 9.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "koncentrat": {
-     "brand": "",
-     "name": "Łowicz koncentrat pomidorowy, 190 g",
-     "size": 190,
-     "unit": "g",
-     "price": 7.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "oliwki": {
-     "brand": "",
-     "name": "Figaro Hiszpańskie oliwki zielone drylowane, 142 g",
-     "size": 142,
-     "unit": "g",
-     "price": 7.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "pesto": {
-     "brand": "",
-     "name": "Provitus Pesto z bazylią, 160 g",
-     "size": 160,
-     "unit": "g",
-     "price": 8.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "pasta_curry": {
-     "brand": "",
-     "name": "Kanokwan pasta curry zielona, 50 g",
-     "size": 50,
-     "unit": "g",
-     "price": 9.99,
+     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     }
    }
   },
   "Krónan": {
-   "checked": "2026-12-03",
+   "checked": "2026-12-04",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2279,12 +2000,12 @@
     },
     "piers": {
      "brand": "",
-     "name": "Holta kjúklingabringur 100%",
-     "size": 640,
+     "name": "Ódýrt kjúklingabringur",
+     "size": 700,
      "unit": "g",
-     "price": 2207,
+     "price": 1938,
      "currency": "ISK",
-     "url": "https://kronan.is/vara/100201209"
+     "url": "https://kronan.is/vara/100244878"
     },
     "indyk_mielone": {
      "brand": "",
@@ -3077,7 +2798,7 @@
      "name": "Hnýfill ýsuflök",
      "size": 750,
      "unit": "g",
-     "price": 2549,
+     "price": 2849,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100267169"
     },
