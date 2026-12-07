@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -316,9 +316,9 @@
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 11.29,
+     "price": 7.9,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,148101/stn,product"
+     "url": "https://www.frisco.pl/pid,1148101/stn,product"
     },
     "tortilla": {
      "brand": "Casa Del Sur",
@@ -694,7 +694,7 @@
      "name": "Kakao (extra ciemne)",
      "size": 150,
      "unit": "g",
-     "price": 15.99,
+     "price": 9.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,291/stn,product"
     },
@@ -1250,13 +1250,13 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "source": "wolt.com",
    "items": {
     "pomidor": {
      "brand": "",
-     "name": "Pomidor malinowy polski 0,5 kg",
-     "size": 500,
+     "name": "Gerber pomidorowa z ryżem, 190 g",
+     "size": 190,
      "unit": "g",
      "price": 9.99,
      "currency": "PLN",
@@ -1733,10 +1733,10 @@
     },
     "daktyle": {
      "brand": "",
-     "name": "Daktyle suszone Deglet Nour, 180 g",
-     "size": 180,
+     "name": "Pomidor daktylowy /cherry 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 7.99,
+     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2131,7 +2131,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-06",
+   "checked": "2026-12-07",
    "source": "kronan.is",
    "items": {
     "pomidor": {
