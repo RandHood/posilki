@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -228,7 +228,7 @@
      "name": "Dorsz altantycki polędwiczki b s mrożony",
      "size": 450,
      "unit": "g",
-     "price": 49.99,
+     "price": 52.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,87171/stn,product"
     },
@@ -249,13 +249,13 @@
      "url": "https://www.frisco.pl/pid,149254/stn,product"
     },
     "twarog": {
-     "brand": "Bieluch",
+     "brand": "Kanka",
      "name": "Twaróg półtłusty",
      "size": 250,
      "unit": "g",
-     "price": 4.26,
+     "price": 4.49,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1014186/stn,product"
+     "url": "https://www.frisco.pl/pid,142601/stn,product"
     },
     "jogurt": {
      "brand": "Kanka",
@@ -280,7 +280,7 @@
      "name": "Ser Feta D.O.P.",
      "size": 200,
      "unit": "g",
-     "price": 17.29,
+     "price": 17.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,110259/stn,product"
     },
@@ -289,7 +289,7 @@
      "name": "Mleko 2% UHT",
      "size": 1000,
      "unit": "ml",
-     "price": 3.69,
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,125923/stn,product"
     },
@@ -298,27 +298,27 @@
      "name": "Kefir Łowicki",
      "size": 400,
      "unit": "g",
-     "price": 3.29,
+     "price": 2.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,129541/stn,product"
     },
     "maslo": {
-     "brand": "Osm Łowicz",
+     "brand": "Polmlek",
      "name": "Masło extra",
      "size": 200,
      "unit": "g",
-     "price": 5.99,
+     "price": 5.49,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,125853/stn,product"
+     "url": "https://www.frisco.pl/pid,11515/stn,product"
     },
     "chleb": {
      "brand": "Biopiekarnia",
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 11.29,
+     "price": 7.9,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,148101/stn,product"
+     "url": "https://www.frisco.pl/pid,1148101/stn,product"
     },
     "tortilla": {
      "brand": "Casa Del Sur",
@@ -829,9 +829,9 @@
      "name": "Sushi wrap łosoś i awokado",
      "size": 210,
      "unit": "g",
-     "price": 17.99,
+     "price": 12.59,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,157611/stn,product"
+     "url": "https://www.frisco.pl/pid,1157611/stn,product"
     },
     "borowki": {
      "brand": "Frisco Fresh",
@@ -942,13 +942,13 @@
      "url": "https://www.frisco.pl/pid,87183/stn,product"
     },
     "pomidorki": {
-     "brand": "Melissa",
-     "name": "Primo Gusto Pomidory koktajlowe",
+     "brand": "Mutti",
+     "name": "Pomidorki koktajlowe",
      "size": 400,
      "unit": "g",
-     "price": 6.79,
+     "price": 9.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,105639/stn,product"
+     "url": "https://www.frisco.pl/pid,897/stn,product"
     },
     "limonka": {
      "brand": "Frisco Fresh",
@@ -1099,7 +1099,7 @@
      "name": "Ser Halloumi",
      "size": 225,
      "unit": "g",
-     "price": 16.99,
+     "price": 17.29,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,142754/stn,product"
     },
@@ -1250,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -2126,7 +2126,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-08",
+   "checked": "2026-12-09",
    "source": "kronan.is",
    "items": {
     "pomidor": {
