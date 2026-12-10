@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -316,9 +316,9 @@
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 7.9,
+     "price": 11.29,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1148101/stn,product"
+     "url": "https://www.frisco.pl/pid,148101/stn,product"
     },
     "tortilla": {
      "brand": "Casa Del Sur",
@@ -829,9 +829,9 @@
      "name": "Sushi wrap łosoś i awokado",
      "size": 210,
      "unit": "g",
-     "price": 12.59,
+     "price": 17.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1157611/stn,product"
+     "url": "https://www.frisco.pl/pid,157611/stn,product"
     },
     "borowki": {
      "brand": "Frisco Fresh",
@@ -1250,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1316,10 +1316,10 @@
     },
     "marchew": {
      "brand": "",
-     "name": "Provitus Marchewka zasmażana, 480 g",
-     "size": 480,
+     "name": "Marchew 0,5 kg",
+     "size": 500,
      "unit": "g",
-     "price": 8.99,
+     "price": 2.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1381,6 +1381,13 @@
      "size": 200,
      "unit": "ml",
      "price": 18.99,
+     "currency": "PLN",
+     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
+    },
+    "szczypiorek": {
+     "brand": "",
+     "name": "Szczypior drobny pęczek",
+     "price": 4.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1537,19 +1544,19 @@
     },
     "wloskie": {
      "brand": "",
-     "name": "Simpl Orzech włoski, 100 g",
-     "size": 100,
-     "unit": "g",
-     "price": 7.99,
+     "name": "Olej z orzechów włoskich, 250 ml",
+     "size": 250,
+     "unit": "ml",
+     "price": 21.59,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "migdaly": {
      "brand": "",
-     "name": "Simpl Migdały łuskane, 100 g",
-     "size": 100,
+     "name": "Carrefour Extra Migdały w czekoladzie, 80 g",
+     "size": 80,
      "unit": "g",
-     "price": 7.99,
+     "price": 6.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1631,15 +1638,6 @@
      "size": 340,
      "unit": "g",
      "price": 6.19,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "pierogi": {
-     "brand": "",
-     "name": "Karczma Bukówka Pierogi ruskie, 500 g",
-     "size": 500,
-     "unit": "g",
-     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1769,15 +1767,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "nerkowce": {
-     "brand": "",
-     "name": "Simpl Orzechy nerkowca, 100 g",
-     "size": 100,
-     "unit": "g",
-     "price": 7.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "orzeszki": {
      "brand": "",
      "name": "NicNac's orzeszki ziemne, 125 g",
@@ -1807,7 +1796,7 @@
     },
     "tost": {
      "brand": "",
-     "name": "Carrefour Chleb tostowy pszenny, 500 g",
+     "name": "Tost pełnoziarnisty, 500 g",
      "size": 500,
      "unit": "g",
      "price": 5.99,
@@ -1825,10 +1814,8 @@
     },
     "awokado": {
      "brand": "",
-     "name": "Maska do włosów odżywcza awokado i masło shea 300ml",
-     "size": 300,
-     "unit": "ml",
-     "price": 14.99,
+     "name": "Awokado sztuka",
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1925,12 +1912,17 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
+    "koperek": {
+     "brand": "",
+     "name": "Koperek pęczek",
+     "price": 4.59,
+     "currency": "PLN",
+     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
+    },
     "pietruszka": {
      "brand": "",
-     "name": "Kamis natka pietruszki, 8 g",
-     "size": 8,
-     "unit": "g",
-     "price": 3.99,
+     "name": "Natka pietruszki pęczek",
+     "price": 4.59,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2126,7 +2118,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-09",
+   "checked": "2026-12-10",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2749,7 +2741,7 @@
      "name": "Good good hnetusmjör fínt",
      "size": 350,
      "unit": "g",
-     "price": 510,
+     "price": 499,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100261138"
     },
