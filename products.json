@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -671,15 +671,6 @@
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
     },
-    "maslo_orzechowe": {
-     "brand": "Deseo",
-     "name": "Masło z orzechów arachidowych (100% orzechów arachidowych)",
-     "size": 200,
-     "unit": "g",
-     "price": 23.99,
-     "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,152309/stn,product"
-    },
     "miod": {
      "brand": "Pszczelarz Kozacki",
      "name": "Miód lipowy",
@@ -862,12 +853,12 @@
     },
     "pomarancza": {
      "brand": "Frisco Fresh",
-     "name": "Pomarańcze siatka",
-     "size": 1000,
+     "name": "Pomarańcze deserowe 3-4 szt. (960g-1440g)",
+     "size": 1200,
      "unit": "g",
-     "price": 6.29,
+     "price": 10.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,141215/stn,product"
+     "url": "https://www.frisco.pl/pid,12075/stn,product"
     },
     "kiwi": {
      "brand": "Frisco Fresh",
@@ -1250,7 +1241,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1273,10 +1264,10 @@
     },
     "papryka": {
      "brand": "",
-     "name": "Papryka czerwona 300g",
-     "size": 300,
+     "name": "Papryka czerwona nadziewana serem, 150 g",
+     "size": 150,
      "unit": "g",
-     "price": 12.99,
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1341,13 +1332,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "rzodkiewki": {
-     "brand": "",
-     "name": "Rzodkiewka pęczek sztuka",
-     "price": 4.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "salata": {
      "brand": "",
      "name": "Mix sałat, 150 g",
@@ -1377,10 +1361,10 @@
     },
     "cytryna": {
      "brand": "",
-     "name": "Żubr cytrynowy 20% 0,2 l",
-     "size": 200,
-     "unit": "ml",
-     "price": 18.99,
+     "name": "Ludwik Płyn do naczyń cytrynowy 900 g",
+     "size": 900,
+     "unit": "g",
+     "price": 11.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1553,10 +1537,10 @@
     },
     "migdaly": {
      "brand": "",
-     "name": "Carrefour Extra Migdały w czekoladzie, 80 g",
-     "size": 80,
+     "name": "Toblerone Szwajcarska czekolada mleczna z nugatem miodowo-migdałowym, 100 g",
+     "size": 100,
      "unit": "g",
-     "price": 6.49,
+     "price": 13.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1643,10 +1627,10 @@
     },
     "krewetki": {
      "brand": "",
-     "name": "Krewetki z masłem czosnkowym, 250 g",
-     "size": 250,
+     "name": "Krewetki w oleju czosnkowym 150g Connoisseur",
+     "size": 150,
      "unit": "g",
-     "price": 29.99,
+     "price": 25.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1764,15 +1748,6 @@
      "size": 180,
      "unit": "g",
      "price": 6.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "orzeszki": {
-     "brand": "",
-     "name": "NicNac's orzeszki ziemne, 125 g",
-     "size": 125,
-     "unit": "g",
-     "price": 11.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2118,7 +2093,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-10",
+   "checked": "2026-12-11",
    "source": "kronan.is",
    "items": {
     "pomidor": {
