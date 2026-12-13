@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -253,9 +253,9 @@
      "name": "Twaróg półtłusty",
      "size": 250,
      "unit": "g",
-     "price": 4.49,
+     "price": 3.14,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,142601/stn,product"
+     "url": "https://www.frisco.pl/pid,1142601/stn,product"
     },
     "jogurt": {
      "brand": "Kanka",
@@ -316,9 +316,9 @@
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 7.9,
+     "price": 11.29,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1148101/stn,product"
+     "url": "https://www.frisco.pl/pid,148101/stn,product"
     },
     "tortilla": {
      "brand": "Casa Del Sur",
@@ -1036,9 +1036,9 @@
      "name": "Twaróg chudy",
      "size": 250,
      "unit": "g",
-     "price": 4.29,
+     "price": 3,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,142602/stn,product"
+     "url": "https://www.frisco.pl/pid,1142602/stn,product"
     },
     "jogurt_grecki": {
      "brand": "Osm Łowicz",
@@ -1241,7 +1241,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1490,10 +1490,10 @@
     },
     "gryczana": {
      "brand": "",
-     "name": "Sonko kasza gryczana prażona, 400 g",
-     "size": 400,
+     "name": "Sante Kasza gryczana prażona, 350 g",
+     "size": 350,
      "unit": "g",
-     "price": 10.99,
+     "price": 7.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1787,7 +1787,7 @@
     },
     "tost": {
      "brand": "",
-     "name": "Tost pełnoziarnisty, 500 g",
+     "name": "Carrefour Chleb tostowy pszenny, 500 g",
      "size": 500,
      "unit": "g",
      "price": 5.99,
@@ -2109,7 +2109,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-12",
+   "checked": "2026-12-13",
    "source": "kronan.is",
    "items": {
     "pomidor": {
