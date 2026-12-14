@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -21,7 +21,7 @@
      "name": "Ogórek długi 1szt.",
      "size": 250,
      "unit": "g",
-     "price": 3.99,
+     "price": 3.39,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,82209/stn,product"
     },
@@ -75,7 +75,7 @@
      "name": "Marchew luz (600g-900g)",
      "size": 750,
      "unit": "g",
-     "price": 1.79,
+     "price": 2.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4030/stn,product"
     },
@@ -84,7 +84,7 @@
      "name": "Ziemniaki jadalne kremowe",
      "size": 2000,
      "unit": "g",
-     "price": 5.49,
+     "price": 4.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,102677/stn,product"
     },
@@ -174,7 +174,7 @@
      "name": "Szczypiorek - pęczek",
      "size": 25,
      "unit": "g",
-     "price": 2.99,
+     "price": 2.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,2999/stn,product"
     },
@@ -343,7 +343,7 @@
      "name": "Ryż biały",
      "size": 1000,
      "unit": "g",
-     "price": 5.59,
+     "price": 6.29,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,145050/stn,product"
     },
@@ -388,7 +388,7 @@
      "name": "Mąka pszenna razowa (typ 2000) BIO",
      "size": 1000,
      "unit": "g",
-     "price": 9.59,
+     "price": 11.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,7474/stn,product"
     },
@@ -406,7 +406,7 @@
      "name": "Migdały",
      "size": 100,
      "unit": "g",
-     "price": 7.99,
+     "price": 9.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,5476/stn,product"
     },
@@ -415,7 +415,7 @@
      "name": "Pestki dyni",
      "size": 100,
      "unit": "g",
-     "price": 6.39,
+     "price": 5.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,40046/stn,product"
     },
@@ -442,7 +442,7 @@
      "name": "Czerwona fasola",
      "size": 310,
      "unit": "g",
-     "price": 7.19,
+     "price": 5.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,152489/stn,product"
     },
@@ -478,7 +478,7 @@
      "name": "Warzywa na patelnię mrożone",
      "size": 450,
      "unit": "g",
-     "price": 7.99,
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,599/stn,product"
     },
@@ -501,13 +501,13 @@
      "url": "https://www.frisco.pl/pid,136348/stn,product"
     },
     "oliwa": {
-     "brand": "Terra Creta",
+     "brand": "Borges",
      "name": "Oliwa z oliwek extra virgin",
      "size": 500,
      "unit": "ml",
-     "price": 26.99,
+     "price": 27.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,148388/stn,product"
+     "url": "https://www.frisco.pl/pid,106333/stn,product"
     },
     "ciecierzyca": {
      "brand": "Metelliana",
@@ -541,7 +541,7 @@
      "name": "Groszek zielony mrożony",
      "size": 450,
      "unit": "g",
-     "price": 8.69,
+     "price": 7.79,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,1480/stn,product"
     },
@@ -559,7 +559,7 @@
      "name": "Mango mrożone BIO",
      "size": 300,
      "unit": "g",
-     "price": 14.99,
+     "price": 16.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,111311/stn,product"
     },
@@ -568,7 +568,7 @@
      "name": "Pierogi ruskie",
      "size": 450,
      "unit": "g",
-     "price": 9.69,
+     "price": 7.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,33881/stn,product"
     },
@@ -586,7 +586,7 @@
      "name": "Komosa ryżowa (Quinoa biała)",
      "size": 300,
      "unit": "g",
-     "price": 8.39,
+     "price": 6.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,125977/stn,product"
     },
@@ -649,7 +649,7 @@
      "name": "Primo Gusto Gnocchi (włoskie kopytka)",
      "size": 500,
      "unit": "g",
-     "price": 6.99,
+     "price": 8.09,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,144057/stn,product"
     },
@@ -667,7 +667,7 @@
      "name": "WHEY 100 Odżywka białkowa WPC o sm. waniliowym",
      "size": 700,
      "unit": "g",
-     "price": 109.99,
+     "price": 99.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
     },
@@ -685,7 +685,7 @@
      "name": "Kakao (extra ciemne)",
      "size": 150,
      "unit": "g",
-     "price": 9.99,
+     "price": 15.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,291/stn,product"
     },
@@ -712,7 +712,7 @@
      "name": "Rodzynki luksusowe",
      "size": 100,
      "unit": "g",
-     "price": 3.29,
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,8032/stn,product"
     },
@@ -721,7 +721,7 @@
      "name": "Chia - nasiona szałwii hiszpańskiej bezglutenowe",
      "size": 250,
      "unit": "g",
-     "price": 6.99,
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,92877/stn,product"
     },
@@ -748,7 +748,7 @@
      "name": "Orzechy nerkowca",
      "size": 100,
      "unit": "g",
-     "price": 9.79,
+     "price": 7.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,40045/stn,product"
     },
@@ -757,7 +757,7 @@
      "name": "Orzeszki ziemne solone",
      "size": 140,
      "unit": "g",
-     "price": 6.99,
+     "price": 8.19,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,170/stn,product"
     },
@@ -865,7 +865,7 @@
      "name": "Kiwi sztuka",
      "size": 80,
      "unit": "g",
-     "price": 1.69,
+     "price": 1.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,147225/stn,product"
     },
@@ -874,7 +874,7 @@
      "name": "Buraki gotowane BIO",
      "size": 500,
      "unit": "g",
-     "price": 5.49,
+     "price": 4.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,144354/stn,product"
     },
@@ -964,7 +964,7 @@
      "name": "Koperek - pęczek",
      "size": 25,
      "unit": "g",
-     "price": 2.99,
+     "price": 2.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,3865/stn,product"
     },
@@ -973,7 +973,7 @@
      "name": "Natka pietruszki - pęczek",
      "size": 25,
      "unit": "g",
-     "price": 2.99,
+     "price": 2.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,3617/stn,product"
     },
@@ -1000,7 +1000,7 @@
      "name": "Kiełbasa śląska z szynki Zero - E",
      "size": 350,
      "unit": "g",
-     "price": 19.49,
+     "price": 17.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,155573/stn,product"
     },
@@ -1018,7 +1018,7 @@
      "name": "Filety śledziowe w sosie koperkowym",
      "size": 280,
      "unit": "g",
-     "price": 8.49,
+     "price": 10.79,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,1816/stn,product"
     },
@@ -1126,7 +1126,7 @@
      "name": "Makaron penne rigate (rurki skośne)",
      "size": 500,
      "unit": "g",
-     "price": 9.99,
+     "price": 6.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,141103/stn,product"
     },
@@ -1153,7 +1153,7 @@
      "name": "Makaron fale (tagliatelle mosse)",
      "size": 400,
      "unit": "g",
-     "price": 5.49,
+     "price": 6.09,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4288/stn,product"
     },
@@ -1216,7 +1216,7 @@
      "name": "Oliwki zielone bez pestki",
      "size": 150,
      "unit": "g",
-     "price": 8.69,
+     "price": 6.09,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,145799/stn,product"
     },
@@ -1241,15 +1241,15 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "source": "wolt.com",
    "items": {
     "pomidor": {
      "brand": "",
-     "name": "Pomidor malinowy polski 0,5 kg",
-     "size": 500,
+     "name": "Pudliszki pomidory całe, 400 g",
+     "size": 400,
      "unit": "g",
-     "price": 9.99,
+     "price": 7.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1316,10 +1316,10 @@
     },
     "ziemniaki": {
      "brand": "",
-     "name": "Ziemniak jadalny do gotowania, 2 kg",
-     "size": 2000,
+     "name": "Ziemniaki 1kg",
+     "size": 1000,
      "unit": "g",
-     "price": 11.99,
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1375,17 +1375,10 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "szczypiorek": {
-     "brand": "",
-     "name": "Szczypior drobny pęczek",
-     "price": 4.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "jajka": {
      "brand": "",
-     "name": "Jaja M, 10 sztuk",
-     "price": 14.99,
+     "name": "Jaja L, 10 sztuk",
+     "price": 16.39,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1454,10 +1447,10 @@
     },
     "chleb": {
      "brand": "",
-     "name": "Chleb żytni 100% krojony, 450 g",
-     "size": 450,
+     "name": "Chleb żytni pełnoziarnisty, 400 g",
+     "size": 400,
      "unit": "g",
-     "price": 7.29,
+     "price": 5.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1544,10 +1537,10 @@
     },
     "migdaly": {
      "brand": "",
-     "name": "Carrefour Extra Migdały w czekoladzie, 80 g",
-     "size": 80,
+     "name": "Toblerone Szwajcarska czekolada mleczna z nugatem miodowo-migdałowym, 100 g",
+     "size": 100,
      "unit": "g",
-     "price": 6.49,
+     "price": 13.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1715,10 +1708,10 @@
     },
     "daktyle": {
      "brand": "",
-     "name": "Pomidor daktylowy /cherry 250 g",
-     "size": 250,
+     "name": "True Dates daktyle peanut butter, 100 g",
+     "size": 100,
      "unit": "g",
-     "price": 10.99,
+     "price": 12.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1871,15 +1864,8 @@
     },
     "kalafior": {
      "brand": "",
-     "name": "Kalafior sztuka",
-     "price": 13.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "pomidorki": {
-     "brand": "",
-     "name": "Pomidor daktylowy /cherry 250 g",
-     "size": 250,
+     "name": "Hortex Kalafior różyczki, 450 g",
+     "size": 450,
      "unit": "g",
      "price": 10.99,
      "currency": "PLN",
@@ -1912,8 +1898,10 @@
     },
     "pietruszka": {
      "brand": "",
-     "name": "Natka pietruszki pęczek",
-     "price": 4.59,
+     "name": "Kamis natka pietruszki, 8 g",
+     "size": 8,
+     "unit": "g",
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2109,7 +2097,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-13",
+   "checked": "2026-12-14",
    "source": "kronan.is",
    "items": {
     "pomidor": {
