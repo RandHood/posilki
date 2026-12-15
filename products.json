@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -228,9 +228,9 @@
      "name": "Dorsz czarny filet bez skóry świeży (300g-500g)",
      "size": 400,
      "unit": "g",
-     "price": 34.99,
+     "price": 24.49,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,158474/stn,product"
+     "url": "https://www.frisco.pl/pid,1158474/stn,product"
     },
     "szynka": {
      "brand": "Sokołów",
@@ -670,6 +670,15 @@
      "price": 99.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
+    },
+    "maslo_orzechowe": {
+     "brand": "Deseo",
+     "name": "Masło z orzechów arachidowych (100% orzechów arachidowych)",
+     "size": 200,
+     "unit": "g",
+     "price": 23.99,
+     "currency": "PLN",
+     "url": "https://www.frisco.pl/pid,152309/stn,product"
     },
     "miod": {
      "brand": "Pszczelarz Kozacki",
@@ -1241,15 +1250,15 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "source": "wolt.com",
    "items": {
     "pomidor": {
      "brand": "",
-     "name": "Pudliszki pomidory całe, 400 g",
-     "size": 400,
+     "name": "Gerber pomidorowa z ryżem, 190 g",
+     "size": 190,
      "unit": "g",
-     "price": 7.99,
+     "price": 9.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1537,10 +1546,10 @@
     },
     "migdaly": {
      "brand": "",
-     "name": "Toblerone Szwajcarska czekolada mleczna z nugatem miodowo-migdałowym, 100 g",
-     "size": 100,
+     "name": "Carrefour Extra Migdały w czekoladzie, 80 g",
+     "size": 80,
      "unit": "g",
-     "price": 13.99,
+     "price": 6.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2097,7 +2106,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-14",
+   "checked": "2026-12-15",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2243,7 +2252,7 @@
      "name": "sítrónur",
      "size": 165,
      "unit": "g",
-     "price": 84,
+     "price": 87,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100253498"
     },
