@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -117,7 +117,7 @@
     },
     "rzodkiewki": {
      "brand": "Frisco Fresh",
-     "name": "Rzodkiewkę bez naci 125g",
+     "name": "Rzodkiewka bez naci 125g",
      "size": 125,
      "unit": "g",
      "price": 2.49,
@@ -253,9 +253,9 @@
      "name": "Twaróg półtłusty",
      "size": 250,
      "unit": "g",
-     "price": 3.14,
+     "price": 4.49,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1142601/stn,product"
+     "url": "https://www.frisco.pl/pid,142601/stn,product"
     },
     "jogurt": {
      "brand": "Kanka",
@@ -316,7 +316,7 @@
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 11.29,
+     "price": 12.39,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,148101/stn,product"
     },
@@ -352,7 +352,7 @@
      "name": "Kasza gryczana prażona",
      "size": 400,
      "unit": "g",
-     "price": 8.39,
+     "price": 9.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,792/stn,product"
     },
@@ -361,7 +361,7 @@
      "name": "Kasza jęczmienna pęczak",
      "size": 400,
      "unit": "g",
-     "price": 3.79,
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,11569/stn,product"
     },
@@ -370,7 +370,7 @@
      "name": "Makaron żytni pełnoziarnisty - świderki",
      "size": 400,
      "unit": "g",
-     "price": 4.89,
+     "price": 4.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,150651/stn,product"
     },
@@ -379,7 +379,7 @@
      "name": "Soczewica czerwona",
      "size": 400,
      "unit": "g",
-     "price": 7.69,
+     "price": 7.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,80199/stn,product"
     },
@@ -424,7 +424,7 @@
      "name": "Tuńczyk bonito w sosie własnym",
      "size": 120,
      "unit": "g",
-     "price": 15.89,
+     "price": 17.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,82191/stn,product"
     },
@@ -451,7 +451,7 @@
      "name": "Hummus tradycyjny",
      "size": 200,
      "unit": "g",
-     "price": 9.99,
+     "price": 10.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,143862/stn,product"
     },
@@ -460,7 +460,7 @@
      "name": "Sos sojowy",
      "size": 150,
      "unit": "ml",
-     "price": 7.99,
+     "price": 8.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,14007/stn,product"
     },
@@ -496,7 +496,7 @@
      "name": "Olej rzepakowy rafinowany",
      "size": 1000,
      "unit": "ml",
-     "price": 11.79,
+     "price": 11.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,136348/stn,product"
     },
@@ -505,7 +505,7 @@
      "name": "Oliwa z oliwek extra virgin",
      "size": 500,
      "unit": "ml",
-     "price": 27.99,
+     "price": 29.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,106333/stn,product"
     },
@@ -532,7 +532,7 @@
      "name": "Kukurydza mini kolby",
      "size": 300,
      "unit": "g",
-     "price": 10.69,
+     "price": 11.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,816/stn,product"
     },
@@ -550,7 +550,7 @@
      "name": "Szpinak liście mrożony",
      "size": 450,
      "unit": "g",
-     "price": 8.39,
+     "price": 9.09,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,5694/stn,product"
     },
@@ -595,7 +595,7 @@
      "name": "Kuskus perłowy",
      "size": 400,
      "unit": "g",
-     "price": 6.49,
+     "price": 7.29,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,145384/stn,product"
     },
@@ -604,7 +604,7 @@
      "name": "Kasza bulgur (4x100g)",
      "size": 400,
      "unit": "g",
-     "price": 6.29,
+     "price": 6.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,108295/stn,product"
     },
@@ -613,7 +613,7 @@
      "name": "Ryż brązowy (4x100g)",
      "size": 400,
      "unit": "g",
-     "price": 5.79,
+     "price": 5.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,14523/stn,product"
     },
@@ -640,7 +640,7 @@
      "name": "Makaron spaghetti",
      "size": 500,
      "unit": "g",
-     "price": 6.49,
+     "price": 7.69,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4/stn,product"
     },
@@ -649,7 +649,7 @@
      "name": "Primo Gusto Gnocchi (włoskie kopytka)",
      "size": 500,
      "unit": "g",
-     "price": 8.09,
+     "price": 9.09,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,144057/stn,product"
     },
@@ -671,21 +671,12 @@
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
     },
-    "maslo_orzechowe": {
-     "brand": "Deseo",
-     "name": "Masło z orzechów arachidowych (100% orzechów arachidowych)",
-     "size": 200,
-     "unit": "g",
-     "price": 23.99,
-     "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,152309/stn,product"
-    },
     "miod": {
      "brand": "Pszczelarz Kozacki",
      "name": "Miód lipowy",
      "size": 400,
      "unit": "g",
-     "price": 17.99,
+     "price": 19.19,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,10344/stn,product"
     },
@@ -712,7 +703,7 @@
      "name": "Daktyle suszone",
      "size": 250,
      "unit": "g",
-     "price": 5.89,
+     "price": 6.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,115763/stn,product"
     },
@@ -730,7 +721,7 @@
      "name": "Chia - nasiona szałwii hiszpańskiej bezglutenowe",
      "size": 250,
      "unit": "g",
-     "price": 8.99,
+     "price": 10.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,92877/stn,product"
     },
@@ -739,7 +730,7 @@
      "name": "Sezam",
      "size": 200,
      "unit": "g",
-     "price": 7.29,
+     "price": 8.09,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,98741/stn,product"
     },
@@ -748,7 +739,7 @@
      "name": "Słonecznik łuskany",
      "size": 100,
      "unit": "g",
-     "price": 3.09,
+     "price": 3.69,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4839/stn,product"
     },
@@ -775,7 +766,7 @@
      "name": "Wafle ryżowe naturalne (bezglutenowe)",
      "size": 130,
      "unit": "g",
-     "price": 4.59,
+     "price": 5.19,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,6213/stn,product"
     },
@@ -793,7 +784,7 @@
      "name": "Pita 4 szt.",
      "size": 330,
      "unit": "g",
-     "price": 9.69,
+     "price": 10.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,148771/stn,product"
     },
@@ -802,7 +793,7 @@
      "name": "Chleb tostowy pełnoziarnisty",
      "size": 500,
      "unit": "g",
-     "price": 6.99,
+     "price": 7.49,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,104065/stn,product"
     },
@@ -847,7 +838,7 @@
      "name": "Truskawka & Rabarbar",
      "size": 500,
      "unit": "ml",
-     "price": 32.99,
+     "price": 39.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,151099/stn,product"
     },
@@ -946,7 +937,7 @@
      "name": "Pomidorki koktajlowe",
      "size": 400,
      "unit": "g",
-     "price": 9.99,
+     "price": 11.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,897/stn,product"
     },
@@ -1045,9 +1036,9 @@
      "name": "Twaróg chudy",
      "size": 250,
      "unit": "g",
-     "price": 3,
+     "price": 4.29,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1142602/stn,product"
+     "url": "https://www.frisco.pl/pid,142602/stn,product"
     },
     "jogurt_grecki": {
      "brand": "Osm Łowicz",
@@ -1144,7 +1135,7 @@
      "name": "Makaron fusili (świderki)",
      "size": 500,
      "unit": "g",
-     "price": 6.49,
+     "price": 7.69,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,2/stn,product"
     },
@@ -1153,7 +1144,7 @@
      "name": "Makaron kokardki (farfalle)",
      "size": 400,
      "unit": "g",
-     "price": 5.29,
+     "price": 5.79,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,364/stn,product"
     },
@@ -1162,7 +1153,7 @@
      "name": "Makaron fale (tagliatelle mosse)",
      "size": 400,
      "unit": "g",
-     "price": 6.09,
+     "price": 6.39,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,4288/stn,product"
     },
@@ -1189,7 +1180,7 @@
      "name": "Passata z polskimi ziołami",
      "size": 500,
      "unit": "g",
-     "price": 6.99,
+     "price": 8.39,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,152170/stn,product"
     },
@@ -1234,7 +1225,7 @@
      "name": "Pasta curry czerwona bezglutenowa",
      "size": 50,
      "unit": "g",
-     "price": 6.29,
+     "price": 7.19,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,41429/stn,product"
     },
@@ -1243,7 +1234,7 @@
      "name": "Sardynki w sosie pomidorowym",
      "size": 110,
      "unit": "g",
-     "price": 6.89,
+     "price": 7.59,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,144918/stn,product"
     }
@@ -2106,7 +2097,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-16",
    "source": "kronan.is",
    "items": {
     "pomidor": {
