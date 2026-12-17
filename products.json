@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -228,9 +228,9 @@
      "name": "Dorsz czarny filet bez skóry świeży (300g-500g)",
      "size": 400,
      "unit": "g",
-     "price": 24.49,
+     "price": 34.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1158474/stn,product"
+     "url": "https://www.frisco.pl/pid,158474/stn,product"
     },
     "szynka": {
      "brand": "Sokołów",
@@ -271,9 +271,9 @@
      "name": "Serek Wiejski",
      "size": 200,
      "unit": "g",
-     "price": 2.59,
+     "price": 1.81,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,144123/stn,product"
+     "url": "https://www.frisco.pl/pid,1144123/stn,product"
     },
     "feta": {
      "brand": "Hotos",
@@ -501,13 +501,13 @@
      "url": "https://www.frisco.pl/pid,136348/stn,product"
     },
     "oliwa": {
-     "brand": "Borges",
+     "brand": "Terra Creta",
      "name": "Oliwa z oliwek extra virgin",
      "size": 500,
      "unit": "ml",
      "price": 29.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,106333/stn,product"
+     "url": "https://www.frisco.pl/pid,148388/stn,product"
     },
     "ciecierzyca": {
      "brand": "Metelliana",
@@ -670,6 +670,15 @@
      "price": 99.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
+    },
+    "maslo_orzechowe": {
+     "brand": "Deseo",
+     "name": "Masło z orzechów arachidowych (100% orzechów arachidowych)",
+     "size": 200,
+     "unit": "g",
+     "price": 24.99,
+     "currency": "PLN",
+     "url": "https://www.frisco.pl/pid,152309/stn,product"
     },
     "miod": {
      "brand": "Pszczelarz Kozacki",
@@ -1241,13 +1250,13 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-15",
+   "checked": "2026-12-17",
    "source": "wolt.com",
    "items": {
     "pomidor": {
      "brand": "",
-     "name": "Gerber pomidorowa z ryżem, 190 g",
-     "size": 190,
+     "name": "Pomidor malinowy polski 0,5 kg",
+     "size": 500,
      "unit": "g",
      "price": 9.99,
      "currency": "PLN",
@@ -1255,10 +1264,10 @@
     },
     "ogorek": {
      "brand": "",
-     "name": "Ogórek krótki 250g",
-     "size": 250,
+     "name": "Simpl Przecier ogórkowy, 300 g",
+     "size": 300,
      "unit": "g",
-     "price": 6.49,
+     "price": 4.39,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1316,10 +1325,10 @@
     },
     "ziemniaki": {
      "brand": "",
-     "name": "Ziemniaki 1kg",
-     "size": 1000,
+     "name": "Ziemniak jadalny do gotowania, 2 kg",
+     "size": 2000,
      "unit": "g",
-     "price": 3.99,
+     "price": 11.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1329,13 +1338,6 @@
      "size": 400,
      "unit": "g",
      "price": 9.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "rzodkiewki": {
-     "brand": "",
-     "name": "Rzodkiewka pęczek sztuka",
-     "price": 4.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1368,17 +1370,24 @@
     },
     "cytryna": {
      "brand": "",
-     "name": "Żubr cytrynowy 20% 0,2 l",
-     "size": 200,
+     "name": "Herbapol Cytryna, 420 ml",
+     "size": 420,
      "unit": "ml",
-     "price": 18.99,
+     "price": 11.99,
+     "currency": "PLN",
+     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
+    },
+    "szczypiorek": {
+     "brand": "",
+     "name": "Szczypior drobny pęczek",
+     "price": 4.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "jajka": {
      "brand": "",
-     "name": "Jaja L, 10 sztuk",
-     "price": 16.39,
+     "name": "Jaja M, 10 sztuk",
+     "price": 14.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1447,10 +1456,10 @@
     },
     "chleb": {
      "brand": "",
-     "name": "Chleb żytni pełnoziarnisty, 400 g",
-     "size": 400,
+     "name": "Chleb żytni 5kromek, 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 5.99,
+     "price": 5.29,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1708,10 +1717,10 @@
     },
     "daktyle": {
      "brand": "",
-     "name": "True Dates daktyle peanut butter, 100 g",
-     "size": 100,
+     "name": "Pomidor daktylowy /cherry 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 12.99,
+     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1751,15 +1760,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "orzeszki": {
-     "brand": "",
-     "name": "NicNac's orzeszki ziemne, 125 g",
-     "size": 125,
-     "unit": "g",
-     "price": 11.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "wafle": {
      "brand": "",
      "name": "Sonko wafle ryżowe naturalne, 130 g",
@@ -1769,18 +1769,9 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "pita": {
-     "brand": "",
-     "name": "Chleb pitta 140g  quality goods",
-     "size": 140,
-     "unit": "g",
-     "price": 5.39,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "tost": {
      "brand": "",
-     "name": "Carrefour Chleb tostowy pszenny, 500 g",
+     "name": "Tost pełnoziarnisty, 500 g",
      "size": 500,
      "unit": "g",
      "price": 5.99,
@@ -1798,8 +1789,10 @@
     },
     "awokado": {
      "brand": "",
-     "name": "Awokado sztuka",
-     "price": 8.99,
+     "name": "Maska do włosów odżywcza awokado i masło shea 300ml",
+     "size": 300,
+     "unit": "ml",
+     "price": 14.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1871,6 +1864,15 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
+    "pomidorki": {
+     "brand": "",
+     "name": "Pomidor daktylowy /cherry 250 g",
+     "size": 250,
+     "unit": "g",
+     "price": 10.99,
+     "currency": "PLN",
+     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
+    },
     "limonka": {
      "brand": "",
      "name": "Limonka 250g",
@@ -1898,10 +1900,8 @@
     },
     "pietruszka": {
      "brand": "",
-     "name": "Kamis natka pietruszki, 8 g",
-     "size": 8,
-     "unit": "g",
-     "price": 3.99,
+     "name": "Natka pietruszki pęczek",
+     "price": 4.59,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2097,7 +2097,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-16",
+   "checked": "2026-12-17",
    "source": "kronan.is",
    "items": {
     "pomidor": {
