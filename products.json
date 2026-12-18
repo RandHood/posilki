@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -671,15 +671,6 @@
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
     },
-    "maslo_orzechowe": {
-     "brand": "Deseo",
-     "name": "Masło z orzechów arachidowych (100% orzechów arachidowych)",
-     "size": 200,
-     "unit": "g",
-     "price": 24.99,
-     "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,152309/stn,product"
-    },
     "miod": {
      "brand": "Pszczelarz Kozacki",
      "name": "Miód lipowy",
@@ -721,7 +712,7 @@
      "name": "Rodzynki luksusowe",
      "size": 100,
      "unit": "g",
-     "price": 3.99,
+     "price": 3.29,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,8032/stn,product"
     },
@@ -862,12 +853,12 @@
     },
     "pomarancza": {
      "brand": "Frisco Fresh",
-     "name": "Pomarańcze deserowe 3-4 szt. (960g-1440g)",
-     "size": 1200,
+     "name": "Pomarańcze 4-7 szt. (800g-1200g)",
+     "size": 1000,
      "unit": "g",
-     "price": 10.99,
+     "price": 6.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,12075/stn,product"
+     "url": "https://www.frisco.pl/pid,82135/stn,product"
     },
     "kiwi": {
      "brand": "Frisco Fresh",
@@ -1250,7 +1241,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1293,24 +1284,6 @@
      "brand": "",
      "name": "Czosnek młody 1 sztuka",
      "price": 3.69,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "brokul": {
-     "brand": "",
-     "name": "Hortex Brokuły różyczki, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 12.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "szpinak": {
-     "brand": "",
-     "name": "Hortex Szpinak liście, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 11.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1370,9 +1343,9 @@
     },
     "cytryna": {
      "brand": "",
-     "name": "Herbapol Cytryna, 420 ml",
-     "size": 420,
-     "unit": "ml",
+     "name": "Ludwik Płyn do naczyń cytrynowy 900 g",
+     "size": 900,
+     "unit": "g",
      "price": 11.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
@@ -1546,10 +1519,10 @@
     },
     "migdaly": {
      "brand": "",
-     "name": "Carrefour Extra Migdały w czekoladzie, 80 g",
-     "size": 80,
+     "name": "Sante Go On Granola proteinowa orzech laskowy migdał czekolada 300 g",
+     "size": 300,
      "unit": "g",
-     "price": 6.49,
+     "price": 16.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1568,33 +1541,6 @@
      "size": 400,
      "unit": "g",
      "price": 9.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "hummus": {
-     "brand": "",
-     "name": "Hummus Bio, 160 g",
-     "size": 160,
-     "unit": "g",
-     "price": 8.79,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "soja": {
-     "brand": "",
-     "name": "Tao Tao Sos sojowo-grzybowy, 150 ml",
-     "size": 150,
-     "unit": "ml",
-     "price": 11.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "warzywa_mr": {
-     "brand": "",
-     "name": "Hortex Warzywa na patelnię z ziołami i papryką, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 12.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1636,10 +1582,10 @@
     },
     "krewetki": {
      "brand": "",
-     "name": "Krewetki z masłem czosnkowym, 250 g",
-     "size": 250,
+     "name": "Krewetki w oleju czosnkowym 150g Connoisseur",
+     "size": 150,
      "unit": "g",
-     "price": 29.99,
+     "price": 25.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1703,15 +1649,6 @@
      "size": 80,
      "unit": "g",
      "price": 9.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "czekolada": {
-     "brand": "",
-     "name": "Merci czekolada gorzka, 100 g",
-     "size": 100,
-     "unit": "g",
-     "price": 12.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1787,15 +1724,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "awokado": {
-     "brand": "",
-     "name": "Maska do włosów odżywcza awokado i masło shea 300ml",
-     "size": 300,
-     "unit": "ml",
-     "price": 14.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "borowki": {
      "brand": "",
      "name": "Łowicz borówka, 230 g",
@@ -1807,10 +1735,10 @@
     },
     "truskawki": {
      "brand": "",
-     "name": "Hortex Truskawki, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 13.99,
+     "name": "Kubuś Waterrr woda smakowa truskawka, 500 ml",
+     "size": 500,
+     "unit": "ml",
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1852,15 +1780,6 @@
      "brand": "",
      "name": "Por sztuka",
      "price": 5.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "kalafior": {
-     "brand": "",
-     "name": "Hortex Kalafior różyczki, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 10.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2042,10 +1961,10 @@
     },
     "napoj_sojowy": {
      "brand": "",
-     "name": "Alpro Napój sojowy 1 l",
-     "size": 1000,
-     "unit": "ml",
-     "price": 15.99,
+     "name": "Alpro deser sojowy waniliowy, 125 g",
+     "size": 125,
+     "unit": "g",
+     "price": 5.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2097,7 +2016,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2387,7 +2306,7 @@
      "name": "MS smjör 250gr",
      "size": 250,
      "unit": "g",
-     "price": 478,
+     "price": 486,
      "currency": "ISK",
      "url": "https://kronan.is/vara/02400002"
     },
