@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -228,9 +228,9 @@
      "name": "Dorsz czarny filet bez skóry świeży (300g-500g)",
      "size": 400,
      "unit": "g",
-     "price": 24.49,
+     "price": 34.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1158474/stn,product"
+     "url": "https://www.frisco.pl/pid,158474/stn,product"
     },
     "szynka": {
      "brand": "Sokołów",
@@ -249,13 +249,13 @@
      "url": "https://www.frisco.pl/pid,149254/stn,product"
     },
     "twarog": {
-     "brand": "Kanka",
+     "brand": "Bieluch",
      "name": "Twaróg półtłusty",
      "size": 250,
      "unit": "g",
-     "price": 4.49,
+     "price": 4.26,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,142601/stn,product"
+     "url": "https://www.frisco.pl/pid,1014186/stn,product"
     },
     "jogurt": {
      "brand": "Kanka",
@@ -316,9 +316,9 @@
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 8.67,
+     "price": 12.39,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1148101/stn,product"
+     "url": "https://www.frisco.pl/pid,148101/stn,product"
     },
     "tortilla": {
      "brand": "Casa Del Sur",
@@ -1250,13 +1250,13 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "source": "wolt.com",
    "items": {
     "pomidor": {
      "brand": "",
-     "name": "Pomidor malinowy polski 0,5 kg",
-     "size": 500,
+     "name": "Gerber pomidorowa z ryżem, 190 g",
+     "size": 190,
      "unit": "g",
      "price": 9.99,
      "currency": "PLN",
@@ -2113,7 +2113,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-19",
+   "checked": "2026-12-20",
    "source": "kronan.is",
    "items": {
     "pomidor": {
