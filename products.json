@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -228,9 +228,9 @@
      "name": "Dorsz czarny filet bez skóry świeży (300g-500g)",
      "size": 400,
      "unit": "g",
-     "price": 24.49,
+     "price": 27.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1158474/stn,product"
+     "url": "https://www.frisco.pl/pid,158474/stn,product"
     },
     "szynka": {
      "brand": "Sokołów",
@@ -316,9 +316,9 @@
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 8.67,
+     "price": 12.39,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1148101/stn,product"
+     "url": "https://www.frisco.pl/pid,148101/stn,product"
     },
     "tortilla": {
      "brand": "Casa Del Sur",
@@ -685,7 +685,7 @@
      "name": "Miód lipowy",
      "size": 400,
      "unit": "g",
-     "price": 19.19,
+     "price": 19.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,10344/stn,product"
     },
@@ -829,9 +829,9 @@
      "name": "Sushi wrap łosoś i awokado",
      "size": 210,
      "unit": "g",
-     "price": 12.59,
+     "price": 17.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1157611/stn,product"
+     "url": "https://www.frisco.pl/pid,157611/stn,product"
     },
     "borowki": {
      "brand": "Frisco Fresh",
@@ -1250,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1298,7 +1298,7 @@
     },
     "brokul": {
      "brand": "",
-     "name": "Hortex Brokuły różyczki, 450 g",
+     "name": "Hortex brokuły różyczki, 450 g",
      "size": 450,
      "unit": "g",
      "price": 12.99,
@@ -1438,7 +1438,7 @@
     },
     "kefir": {
      "brand": "",
-     "name": "Robico Kefir 1.5%, 400 g",
+     "name": "Robico kefir 1.5%, 400 g",
      "size": 400,
      "unit": "g",
      "price": 4.89,
@@ -1474,7 +1474,7 @@
     },
     "platki": {
      "brand": "",
-     "name": "Młyny Stoisław Płatki owsiane górskie ekstra, 500 g",
+     "name": "Młyny Stoisław płatki owsiane górskie ekstra, 500 g",
      "size": 500,
      "unit": "g",
      "price": 5.49,
@@ -1483,7 +1483,7 @@
     },
     "ryz": {
      "brand": "",
-     "name": "Carrefour Simpl Ryż biały długoziarnisty, 1 kg",
+     "name": "Carrefour Simpl ryż biały długoziarnisty, 1 kg",
      "size": 1000,
      "unit": "g",
      "price": 7.49,
@@ -1573,7 +1573,7 @@
     },
     "fasola": {
      "brand": "",
-     "name": "Cenos Fasola czerwona, 400 g",
+     "name": "Cenos fasola czerwona, 400 g",
      "size": 400,
      "unit": "g",
      "price": 9.49,
@@ -1582,7 +1582,7 @@
     },
     "hummus": {
      "brand": "",
-     "name": "Hummus Bio, 160 g",
+     "name": "Hummus BIO, 160 g",
      "size": 160,
      "unit": "g",
      "price": 8.79,
@@ -1609,7 +1609,7 @@
     },
     "olej": {
      "brand": "",
-     "name": "Kujawski Olej rzepakowy z pierwszego tłoczenia, 500 ml",
+     "name": "Kujawski olej rzepakowy z pierwszego tłoczenia, 500 ml",
      "size": 500,
      "unit": "ml",
      "price": 9.49,
@@ -1636,7 +1636,7 @@
     },
     "kukurydza": {
      "brand": "",
-     "name": "Mc Kukurydza konserwowa, 340 g",
+     "name": "Mc kukurydza konserwowa, 340 g",
      "size": 340,
      "unit": "g",
      "price": 6.19,
@@ -1726,7 +1726,7 @@
     },
     "daktyle": {
      "brand": "",
-     "name": "Daktyle suszone Deglet Nour, 180 g",
+     "name": "Daktyle suszone deglet nour, 180 g",
      "size": 180,
      "unit": "g",
      "price": 7.99,
@@ -1735,7 +1735,7 @@
     },
     "rodzynki": {
      "brand": "",
-     "name": "Simpl Rodzynki, 100 g",
+     "name": "Simpl rodzynki, 100 g",
      "size": 100,
      "unit": "g",
      "price": 2.49,
@@ -1807,10 +1807,8 @@
     },
     "awokado": {
      "brand": "",
-     "name": "Maska do włosów odżywcza awokado i masło shea 300ml",
-     "size": 300,
-     "unit": "ml",
-     "price": 14.99,
+     "name": "Awokado sztuka",
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1825,7 +1823,7 @@
     },
     "truskawki": {
      "brand": "",
-     "name": "Hortex Truskawki, 450 g",
+     "name": "Hortex truskawki, 450 g",
      "size": 450,
      "unit": "g",
      "price": 13.99,
@@ -1959,7 +1957,7 @@
     },
     "ser_zolty": {
      "brand": "",
-     "name": "Mlekpol ser Gouda, 150 g",
+     "name": "Mlekpol ser gouda, 150 g",
      "size": 150,
      "unit": "g",
      "price": 7.79,
@@ -2040,7 +2038,7 @@
     },
     "tagliatelle": {
      "brand": "",
-     "name": "Lubella Makaron wstążki, 400 g",
+     "name": "Lubella makaron wstążki, 400 g",
      "size": 400,
      "unit": "g",
      "price": 7.49,
@@ -2104,7 +2102,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-21",
+   "checked": "2026-12-22",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2250,7 +2248,7 @@
      "name": "sítrónur",
      "size": 165,
      "unit": "g",
-     "price": 87,
+     "price": 88,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100253498"
     },
@@ -2884,12 +2882,12 @@
     },
     "truskawki": {
      "brand": "",
-     "name": "BelOrta jarðarber 500g",
+     "name": "Ideal Fruits IF jarðarber",
      "size": 500,
      "unit": "g",
-     "price": 1479,
+     "price": 1379,
      "currency": "ISK",
-     "url": "https://kronan.is/vara/100254313"
+     "url": "https://kronan.is/vara/100261360"
     },
     "gruszka": {
      "brand": "",
