@@ -1,20 +1,20 @@
 {
  "version": 1,
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
      "brand": "Frisco Fresh",
-     "name": "Pomidor daktylowy",
-     "size": 500,
+     "name": "Pomidory daktylowe",
+     "size": 250,
      "unit": "g",
-     "price": 12.99,
+     "price": 5.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,148287/stn,product"
+     "url": "https://www.frisco.pl/pid,94939/stn,product"
     },
     "ogorek": {
      "brand": "Frisco Fresh",
@@ -183,9 +183,9 @@
      "name": "Filet z piersi z kurczaka (400g-600g)",
      "size": 500,
      "unit": "g",
-     "price": 15.99,
+     "price": 11.19,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,132948/stn,product"
+     "url": "https://www.frisco.pl/pid,1132948/stn,product"
     },
     "indyk_mielone": {
      "brand": "Indykpol",
@@ -249,13 +249,13 @@
      "url": "https://www.frisco.pl/pid,149254/stn,product"
     },
     "twarog": {
-     "brand": "Bieluch",
+     "brand": "Kanka",
      "name": "Twaróg półtłusty",
      "size": 250,
      "unit": "g",
-     "price": 4.26,
+     "price": 4.49,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1014186/stn,product"
+     "url": "https://www.frisco.pl/pid,142601/stn,product"
     },
     "jogurt": {
      "brand": "Kanka",
@@ -316,9 +316,9 @@
      "name": "Chleb żytni razowy BIO",
      "size": 350,
      "unit": "g",
-     "price": 12.39,
+     "price": 8.67,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,148101/stn,product"
+     "url": "https://www.frisco.pl/pid,1148101/stn,product"
     },
     "tortilla": {
      "brand": "Casa Del Sur",
@@ -829,9 +829,9 @@
      "name": "Sushi wrap łosoś i awokado",
      "size": 210,
      "unit": "g",
-     "price": 17.99,
+     "price": 12.59,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,157611/stn,product"
+     "url": "https://www.frisco.pl/pid,1157611/stn,product"
     },
     "borowki": {
      "brand": "Frisco Fresh",
@@ -1250,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1905,8 +1905,10 @@
     },
     "pietruszka": {
      "brand": "",
-     "name": "Natka pietruszki pęczek",
-     "price": 4.59,
+     "name": "Kamis natka pietruszki, 8 g",
+     "size": 8,
+     "unit": "g",
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2102,7 +2104,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-22",
+   "checked": "2026-12-23",
    "source": "kronan.is",
    "items": {
     "pomidor": {
