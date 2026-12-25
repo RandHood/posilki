@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -219,9 +219,9 @@
      "name": "Łosoś norweski filet extra ze skórą - surowy (porcja)",
      "size": 180,
      "unit": "g",
-     "price": 13.29,
+     "price": 18.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1145518/stn,product"
+     "url": "https://www.frisco.pl/pid,145518/stn,product"
     },
     "dorsz": {
      "brand": "Abramczyk",
@@ -271,9 +271,9 @@
      "name": "Serek Wiejski",
      "size": 200,
      "unit": "g",
-     "price": 1.81,
+     "price": 2.59,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1144123/stn,product"
+     "url": "https://www.frisco.pl/pid,144123/stn,product"
     },
     "feta": {
      "brand": "Hotos",
@@ -829,9 +829,9 @@
      "name": "Sushi wrap łosoś i awokado",
      "size": 210,
      "unit": "g",
-     "price": 12.59,
+     "price": 17.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1157611/stn,product"
+     "url": "https://www.frisco.pl/pid,157611/stn,product"
     },
     "borowki": {
      "brand": "Frisco Fresh",
@@ -1000,9 +1000,9 @@
      "name": "Polędwiczka wieprzowa (400g-600g)",
      "size": 500,
      "unit": "g",
-     "price": 23.99,
+     "price": 16.79,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,141014/stn,product"
+     "url": "https://www.frisco.pl/pid,1141014/stn,product"
     },
     "kielbasa": {
      "brand": "Jbb Bałdyga",
@@ -1250,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1316,19 +1316,19 @@
     },
     "marchew": {
      "brand": "",
-     "name": "Marchew 0,5 kg",
-     "size": 500,
+     "name": "Provitus Marchewka zasmażana, 480 g",
+     "size": 480,
      "unit": "g",
-     "price": 2.99,
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "ziemniaki": {
      "brand": "",
-     "name": "Ziemniak jadalny do gotowania, 2 kg",
-     "size": 2000,
+     "name": "Ziemniaki 1kg",
+     "size": 1000,
      "unit": "g",
-     "price": 11.99,
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1374,13 +1374,6 @@
      "size": 200,
      "unit": "ml",
      "price": 18.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "szczypiorek": {
-     "brand": "",
-     "name": "Szczypior drobny pęczek",
-     "price": 4.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1604,15 +1597,6 @@
      "size": 450,
      "unit": "g",
      "price": 12.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "olej": {
-     "brand": "",
-     "name": "Kujawski olej rzepakowy z pierwszego tłoczenia, 500 ml",
-     "size": 500,
-     "unit": "ml",
-     "price": 9.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1852,8 +1836,10 @@
     },
     "kiwi": {
      "brand": "",
-     "name": "Kiwi szt",
-     "price": 3.69,
+     "name": "Dr. Oetker Galaretka o smaku kiwi, 72 g",
+     "size": 72,
+     "unit": "g",
+     "price": 2.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1904,13 +1890,6 @@
      "size": 190,
      "unit": "g",
      "price": 11.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "koperek": {
-     "brand": "",
-     "name": "Koperek pęczek",
-     "price": 4.59,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2104,7 +2083,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-24",
+   "checked": "2026-12-25",
    "source": "kronan.is",
    "items": {
     "pomidor": {
