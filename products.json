@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -1250,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1282,10 +1282,10 @@
     },
     "cebula": {
      "brand": "",
-     "name": "Cebula 0,5 kg",
-     "size": 500,
+     "name": "Cebula szalotka 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 4.49,
+     "price": 8.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1361,10 +1361,10 @@
     },
     "jablko": {
      "brand": "",
-     "name": "Jabłka 0.5kg",
-     "size": 500,
+     "name": "Krasnystaw owsianka na jogurcie z jabłkiem, 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 4.39,
+     "price": 4.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1431,10 +1431,10 @@
     },
     "kefir": {
      "brand": "",
-     "name": "Robico kefir 1.5%, 400 g",
-     "size": 400,
+     "name": "Robico Kefir 1.5%, 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 4.89,
+     "price": 3.89,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1866,15 +1866,6 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "pomidorki": {
-     "brand": "",
-     "name": "Pomidor daktylowy /cherry 250 g",
-     "size": 250,
-     "unit": "g",
-     "price": 10.99,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "limonka": {
      "brand": "",
      "name": "Limonka 250g",
@@ -2083,7 +2074,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-25",
+   "checked": "2026-12-26",
    "source": "kronan.is",
    "items": {
     "pomidor": {
