@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -577,7 +577,7 @@
      "name": "Krewetki 31-40 blanszowane mrożone",
      "size": 400,
      "unit": "g",
-     "price": 37.99,
+     "price": 21.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,158166/stn,product"
     },
@@ -667,7 +667,7 @@
      "name": "WHEY 100 Odżywka białkowa WPC o sm. waniliowym",
      "size": 700,
      "unit": "g",
-     "price": 99.99,
+     "price": 109.99,
      "currency": "PLN",
      "url": "https://www.frisco.pl/pid,153999/stn,product"
     },
@@ -1250,7 +1250,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1264,10 +1264,10 @@
     },
     "ogorek": {
      "brand": "",
-     "name": "Ogórek gruntowy 0,25kg",
+     "name": "Ogórek krótki 250g",
      "size": 250,
      "unit": "g",
-     "price": 6.79,
+     "price": 6.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1429,30 +1429,12 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
-    "kefir": {
-     "brand": "",
-     "name": "Robico Kefir 1.5%, 250 g",
-     "size": 250,
-     "unit": "g",
-     "price": 3.89,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
     "maslo": {
      "brand": "",
      "name": "Lurpak masło klasyczne, 200 g",
      "size": 200,
      "unit": "g",
      "price": 15.49,
-     "currency": "PLN",
-     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
-    },
-    "chleb": {
-     "brand": "",
-     "name": "Chleb żytni 100% krojony, 450 g",
-     "size": 450,
-     "unit": "g",
-     "price": 7.29,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1886,8 +1868,10 @@
     },
     "pietruszka": {
      "brand": "",
-     "name": "Natka pietruszki pęczek",
-     "price": 4.59,
+     "name": "Kamis natka pietruszki, 8 g",
+     "size": 8,
+     "unit": "g",
+     "price": 3.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2074,7 +2058,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "source": "kronan.is",
    "items": {
     "pomidor": {
