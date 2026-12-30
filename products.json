@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -219,9 +219,9 @@
      "name": "Łosoś norweski filet extra ze skórą - surowy (porcja)",
      "size": 180,
      "unit": "g",
-     "price": 13.29,
+     "price": 18.99,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,1145518/stn,product"
+     "url": "https://www.frisco.pl/pid,145518/stn,product"
     },
     "dorsz": {
      "brand": "Abramczyk",
@@ -258,13 +258,13 @@
      "url": "https://www.frisco.pl/pid,142601/stn,product"
     },
     "jogurt": {
-     "brand": "Kanka",
-     "name": "Jogurt naturalny",
-     "size": 400,
+     "brand": "Bakoma",
+     "name": "Jogurt naturalny gęsty",
+     "size": 370,
      "unit": "g",
-     "price": 2.99,
+     "price": 4.39,
      "currency": "PLN",
-     "url": "https://www.frisco.pl/pid,142614/stn,product"
+     "url": "https://www.frisco.pl/pid,1150/stn,product"
     },
     "serek": {
      "brand": "Kanka",
@@ -1259,7 +1259,7 @@
    }
   },
   "Wolt Market": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "source": "wolt.com",
    "items": {
     "pomidor": {
@@ -1325,19 +1325,28 @@
     },
     "marchew": {
      "brand": "",
-     "name": "Provitus Marchewka zasmażana, 480 g",
-     "size": 480,
+     "name": "Marchew 0,5 kg",
+     "size": 500,
      "unit": "g",
-     "price": 8.99,
+     "price": 2.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "ziemniaki": {
      "brand": "",
-     "name": "Ziemniaki 1kg",
-     "size": 1000,
+     "name": "Ziemniak jadalny do gotowania, 2 kg",
+     "size": 2000,
      "unit": "g",
-     "price": 3.99,
+     "price": 11.99,
+     "currency": "PLN",
+     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
+    },
+    "cukinia": {
+     "brand": "",
+     "name": "Cukinia 400g",
+     "size": 400,
+     "unit": "g",
+     "price": 9.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1352,10 +1361,10 @@
     },
     "banan": {
      "brand": "",
-     "name": "Banan 0.5kg",
-     "size": 500,
+     "name": "Krasnystaw Owsianka na jogurcie z bananem, 250 g",
+     "size": 250,
      "unit": "g",
-     "price": 5.99,
+     "price": 4.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1429,10 +1438,19 @@
     },
     "mleko": {
      "brand": "",
-     "name": "Mleko zambrowskie UHT 3.2 %, 1 l",
+     "name": "Mlekovita mleko świeże 3.2%, 1 l",
      "size": 1000,
      "unit": "ml",
-     "price": 6.29,
+     "price": 5.99,
+     "currency": "PLN",
+     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
+    },
+    "kefir": {
+     "brand": "",
+     "name": "Krasnystaw kefir, 420 g",
+     "size": 420,
+     "unit": "g",
+     "price": 4.89,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1762,10 +1780,10 @@
     },
     "tost": {
      "brand": "",
-     "name": "Sertop ser topiony plastry tostowy, 130 g",
-     "size": 130,
+     "name": "Tost pełnoziarnisty, 500 g",
+     "size": 500,
      "unit": "g",
-     "price": 5.49,
+     "price": 5.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1780,10 +1798,8 @@
     },
     "awokado": {
      "brand": "",
-     "name": "Maska do włosów odżywcza awokado i masło shea 300ml",
-     "size": 300,
-     "unit": "ml",
-     "price": 14.99,
+     "name": "Awokado sztuka",
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1807,28 +1823,26 @@
     },
     "gruszka": {
      "brand": "",
-     "name": "Bestbir Gruszka-Melisa Fruit Beer 4.7%, 0.5 l",
+     "name": "Gruszka konferencja 0.5kg",
      "size": 500,
-     "unit": "ml",
-     "price": 7.99,
+     "unit": "g",
+     "price": 8.99,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "pomarancza": {
      "brand": "",
-     "name": "Marmolada pomarańczowa, 370 g",
-     "size": 370,
+     "name": "Pomarańcze 300g",
+     "size": 300,
      "unit": "g",
-     "price": 8.49,
+     "price": 5.49,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
     "kiwi": {
      "brand": "",
-     "name": "Dr. Oetker Galaretka o smaku kiwi, 72 g",
-     "size": 72,
-     "unit": "g",
-     "price": 2.99,
+     "name": "Kiwi szt",
+     "price": 3.69,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -1873,12 +1887,17 @@
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
+    "koperek": {
+     "brand": "",
+     "name": "Koperek pęczek",
+     "price": 4.59,
+     "currency": "PLN",
+     "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
+    },
     "pietruszka": {
      "brand": "",
-     "name": "Kamis natka pietruszki, 8 g",
-     "size": 8,
-     "unit": "g",
-     "price": 3.99,
+     "name": "Natka pietruszki pęczek",
+     "price": 4.59,
      "currency": "PLN",
      "url": "https://wolt.com/pl/pol/warsaw/venue/wolt-market-centrum-2"
     },
@@ -2065,7 +2084,7 @@
    }
   },
   "Krónan": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "source": "kronan.is",
    "items": {
     "pomidor": {
@@ -2087,9 +2106,9 @@
     "papryka": {
      "brand": "",
      "name": "paprika rauð",
-     "size": 200,
+     "size": 205,
      "unit": "g",
-     "price": 209,
+     "price": 219,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100253122"
     },
@@ -2848,7 +2867,7 @@
      "name": "Ideal Fruits IF jarðarber",
      "size": 500,
      "unit": "g",
-     "price": 1379,
+     "price": 1399,
      "currency": "ISK",
      "url": "https://kronan.is/vara/100261360"
     },
