@@ -1,10 +1,10 @@
 {
  "version": 1,
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "note": "Written by scripts/update-products.mjs. Products are matched by search, so check the label in the store.",
  "stores": {
   "Frisco": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "source": "frisco.pl",
    "items": {
     "pomidor": {
@@ -2068,7 +2068,7 @@
    }
   },
   "Krónan": {
-   "checked": "2027-01-01",
+   "checked": "2027-01-02",
    "source": "kronan.is",
    "items": {
     "pomidor": {
